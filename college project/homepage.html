@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Banking</title>
+    <link rel="stylesheet" href="stylehome.css">
+    <link rel="icon" type="img/jpg"  sizes="32x32" href="webicon4.jpg">
+    <script src="homepg.js"></script>
+</head>
+<body>
+    <header>
+        <div id="headlogo">
+            <img src="logo2.jpg" alt="site logo" id="logo">
+            <button class="signup" style="float: right;" onclick= "document.location='login.html'">SIGN UP</button>
+            <div class="searchicon" style="float: right;">
+            <input type="search" name="searchtext" id="searchbar" placeholder="Search...">
+            </div>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="homepage.html"><img class="homebtn" src="home.jpg" alt="This is home page." height="5%" width="3%" 
+                style="float: left; padding: 6px 4px 4px 4px"></a></li>&nbsp;&nbsp;&nbsp;
+            <li>
+                <div class="dropdown">
+                    <button class="dropbtn">PERSONAL&nbsp;&nbsp;<i class="arrow down"></i></button>
+                    <div class="navlist">
+                        <div class="column4">
+                            <h1 id="navh">Bank</h1>
+                            <a href="https://mygsb.bank/personal/bank/checking/">Checking</a><br>
+                            <a href="https://mygsb.bank/personal/bank/savings/">Savings</a><br>
+                            <a href="https://mygsb.bank/personal/bank/iras/">IRAs</a><br>
+                            <a href="https://mygsb.bank/personal/bank/hsa/">HSA</a><br>
+                            <a href="https://mygsb.bank/personal/bank/visa-debit-card-rewards/">Visa Debit Cards & Rewards</a><br>
+                            <a href="https://mygsb.bank/personal/bank/deposit-rates/">Deposit Rates</a><br>
+                        </div>
+                        <div class="column4">
+                            <h1 id="navh">Borrow</h1>
+                            <a href="https://mygsb.bank/personal/borrow/mortgages/">Mortgages</a><br>
+                            <a href="https://mygsb.bank/personal/borrow/home-equity/">Home Equity</a><br>
+                            <a href="https://mygsb.bank/personal/borrow/personal-loans/">Personal Loans</a><br>
+                            <a href="https://mygsb.bank/personal/borrow/lending-rates/">Lending Rates</a><br>
+                        </div>
+                        <div class="column4">
+                            <h1 id="navh">Knowledge Bank</h1>
+                            <a href="https://mygsb.bank/personal/knowledge-bank/calculators/">Calculators</a><br>
+                            <a href="https://mygsb.bank/personal/knowledge-bank/fraud-prevention/">Fraud Prevention</a><br>
+                        </div>
+                        <div class="column4">
+                            <h1 id="navh">Services</h1>
+                            <a href="https://mygsb.bank/personal/knowledge-bank/personal-service-self-service-center/">Self Service Center</a><br>
+                            <a href="https://mygsb.bank/digital-banking/">Digital Banking</a><br>
+                            <a href="https://mygsb.bank/personal/services/easyswitch-kit/">EasySwitch Kit</a><br>
+                        </div>
+                    </div>
+                </div>
+            </li>&nbsp;
+            <li>
+                <div class="dropdown">
+                    <button class="dropbtn">BUSINESS&nbsp;&nbsp;<i class="arrow down"></i></button>
+                    <div class="navlist">
+                        <div class="column4">
+                            <h1 id="navh">Bank</h1>
+                            <a href="https://mygsb.bank/business/bank/business-checking/">Business Checking</a><br>
+                            <a href="https://mygsb.bank/business/bank/business-savings/">Business Savings</a><br>
+                            <a href="https://mygsb.bank/business/bank/business-visa-debit-card/">Business Visa Debit Card</a><br>
+                            <a href="https://mygsb.bank/business/bank/business-deposit-rates/">Business Deposit Rates</a><br>
+                        </div>
+                        <div class="column4">
+                            <h1 id="navh">Borrow</h1>
+                            <a href="https://mygsb.bank/business/borrow/commercial-real-estate-loans/">Commercial Real Estate Loans</a><br>
+                            <a href="https://mygsb.bank/business/borrow/contact-commercial-lender/">Contact Commercial Lender</a><br>
+                            <a href="https://mygsb.bank/business/borrow/term-loans/">Term Loans</a><br>
+                            <a href="https://mygsb.bank/business/borrow/sba-loans/">SBA Loans</a><br>
+                            <a href="https://mygsb.bank/business/borrow/lines-of-credit/">Lines of Credit</a><br>
+                        </div>
+                        <div class="column4">
+                            <h1 id="navh">Knowledge Bank</h1>
+                            <a href="https://mygsb.bank/business/business-testimonials/">Business Testimonials</a><br>
+                            <a href="https://mygsb.bank/business/knowledge-bank/fraud-prevention/">Fraud Prevention</a><br>
+                        </div>
+                        <div class="column4">
+                            <h1 id="navh">Services</h1>
+                            <a href="https://mygsb.bank/business/service/business-digital-banking/">Business Digital Banking</a><br>
+                            <a href="https://mygsb.bank/business/service/cash-management/">Cash Management</a><br>
+                            <a href="https://mygsb.bank/business/service/contact-cash-management-team/">Contact Cash Management Team</a><br>
+                            <a href="https://mygsb.bank/business/service/access-at-work/">Bank at Work</a><br>
+                        </div>
+                    </div>
+                </div>
+            </li>&nbsp;
+            <li>
+                <div class="dropdown">
+                    <button class="dropbtn">INVEST & INSURE&nbsp;&nbsp;<i class="arrow down"></i></button>
+                    <div class="navlist">
+                        <div class="column" id="d6">
+                            <h1 id="navh">IRA</h1>
+                            <a href="https://www.alliantcreditunion.org/invest/open-a-traditional-ira">Traditional IRA</a><br>
+                            <a href="https://www.alliantcreditunion.org/invest/open-a-roth-ira-account">Roth IRA</a><br>
+                            <a href="https://www.alliantcreditunion.org/invest/sep-ira-account">SEP IRA</a><br>
+                        </div>
+                        <div class="column" id="d6">
+                            <h1 id="navh">Services</h1>
+                            <a href="https://www.liberty-bank.com/retirement-planning-CT/about-investment-services">
+                                About Investment Services</a><br>
+                            <a href="https://www.liberty-bank.com/retirement-planning-CT/meet-our-financial-advisors">
+                                Meeting our Financial Advisors</a><br>
+                            <a href="https://www.liberty-bank.com/retirement-planning-CT/contact-liberty-bank-investment-services">
+                                Contact Liberty Bank Investment Services</a><br>
+                            <a href="https://www.raymondjames.com/">Raynold James Financial Services</a><br>
+                        </div>
+                        <div class="column" id="d6">
+                            <h1 id="navh">Other</h1>
+                            <a href="https://www.alliantcreditunion.org/invest/trust-account">Trust Account</a><br>
+                            <a href="https://www.alliantcreditunion.org/#investmentServices">Alliant Retirement and Investment Services</a><br>
+                        </div>
+                    </div>
+                </div>
+            </li>&nbsp;
+            <li>
+                <div class="dropdown">
+                    <button class="dropbtn">FORMS&nbsp;&nbsp;<i class="arrow down"></i></button>
+                    <div class="navlist" style="width: 250px; padding-left: 20px;">
+                        <div class="column6" id="">
+                            <a href="loan.html">Personal Loan</a><br>
+                            <a href="business_loan.html">Business Loan</a><br>
+                            <a href="https://www.hdfcbank.com/personal/pay/bill-payments">Bill Payment</a><br>
+                            <a href="accopen.html">Account Opening</a><br>
+                    </div>
+                </div>
+            </li>&nbsp;
+            <li>
+                <div class="abox">
+                    <button class="abtn" onclick="document.location='#s4'">ABOUT US</button>
+                </div></li>&nbsp;
+            <li>
+                <div class="abox">
+                    <button class="abtn" onclick="document.location='#s5'">CONTACT</button>
+                </div></li>&nbsp;
+            <li></li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <li>
+                <button class="link" style="float: right;" 
+                onclick="window.location.href='https://sbi.co.in/web/personal-banking/digital/internet-banking';">INTERNET BANKING</button>
+            </li>  
+        </ul>
+    </nav>
+    <main>
+        <section id="s1">
+            <br><br><br>
+            
+            <div class="row">
+           <div class="mainbox" id="sidebox">
+            <div id="textbox">
+            <p class="mainh" id="p1">Sit back, relax and earn a higher rate</p>
+            <p class="mainh" id="p2">Lock in 5.15% APY57 with an 18-month certificate</p>
+<button class="learn" onclick="window.location.href=
+'https://www.alliantcreditunion.org/bank/credit-union-certificate?utm_campaign=certificates-042123&utm_source=website&utm_medium=banner&utm_content=home_hero';" >
+    Learn More</button>
+            </div>
+           </div>
+           <div class="mainbox">
+                <div id="fbox">
+                    <form action="" id="form1">
+                    <h1 id="headlogin">Online Banking Login</h1>
+                    <label for="username" class="labeldata1">Username</label><br><br>
+                    <input type="text" name="username" id="username1" required><br><br>
+                    <label for="password" class="labeldata1">Password</label><br><br>
+                    <input type="password" name="password" id="password1" required><br><br><br>
+                    <input type="submit" value="LOGIN" id="submitbtn1">
+                    <div class="enrollbox" style="line-height: 3px; float: right; margin: 0 20px;">
+                    <p><a class="enroll" href="login.html">First&nbsp;time&nbsp;user?&nbsp;Enroll&nbsp;now!</a></p>
+                    <p><a class="enroll" href="">Forgot User ID?</a></p>
+                    <p><a class="enroll" href="">Forgot Password?</a></p>
+                    </div>
+                    <br><br><br><br>
+                    </form>
+                </div>
+           </div>
+            </div>
+           <br><br><br>
+        </section>
+        <section id="s2">
+            <h1 id="s2hd">HOW CAN WE HELP YOU?</h1>
+            <hr color="darkblue" size="10px">
+            <div>
+                <div class="row">
+                    <div class="column5">
+                        <div class="anime">
+                        <ul>
+                            <li>
+                                <div class="list">
+                                    <button type="button" class="s2btn" id="div1" onclick="myfunction(1)" 
+                                    style="background-color: rgb(8, 8, 75); color: white;">CHECKING</button>
+                                </div> 
+                            </li>
+                            <li>
+                                <div class="list">
+                                    <button type="button" class="s2btn" id="div2" onclick="myfunction(2)">HOME LENDING</button>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list">
+                                  <button type="button" class="s2btn" id="div3" onclick="myfunction(3)">SAVINGS</button>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list">
+                                    <button type="button" class="s2btn" id="div4" onclick="myfunction(4)">PERSONAL FINANCING</button>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list">
+                                    <button type="button" class="s2btn" id="div5" onclick="myfunction(5)">COMMERCIAL REAL ESTATE LOANS</button>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list">
+                                    <button type="button" class="s2btn" id="div6" onclick="myfunction(6)">BUSINESS CHECKING</button>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list">
+                                    <button type="button" class="s2btn" id="div7" onclick="myfunction(7)">TERM LOANS</button>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list">
+                                    <button type="button" class="s2btn" id="div8" onclick="myfunction(8)">BUSINESS SAVINGS</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    </div>
+                    <div class="column5" id="subbox">
+                        <div class="databox">
+                        <div class="subcol" id="subdiv1">
+                            <img src="subdiv1.jpg" alt=""><br>
+                            <p class="subp">START A CHECKING RELATIONSHIP</p>
+                            <pre class="subl">
+We offer a variety of checking accounts with complementary rewards
+and services to fit your unique needs.
+                            </pre>
+    <button class="lmbtn" onclick="window.location.href = 'https://mygsb.bank/personal/bank/checking/';">LEARN MORE</button>
+                        </div>
+                        <div class="subcol" id="subdiv2">
+                            <img src="subdiv2.png" alt="" height="10%" width="10%"><br>
+                            <p class="subp">MAKE YOUR MORTGAGE MOVE</p>
+                            <pre class="subl">
+Whether you’re buying your 1st home, a forever home or are looking
+to refinance, we’re here for you.
+                            </pre>
+       <button class="lmbtn" onclick="window.location.href = 'https://mygsb.bank/personal/borrow/mortgages/';"">LEARN MORE</button>
+                        </div>
+                        <div class="subcol" id="subdiv3">
+                            <img src="subdiv3.png" alt="" height="10%" width="10%"><br>
+                            <p class="subp">START SAVING</p>
+                            <pre class="subl">
+Take advantage of our competitive rates and flexible solutions
+to reach your savings goals.
+                            </pre>
+        <button class="lmbtn" onclick="window.location.href= 'https://mygsb.bank/personal/bank/savings/';">LEARN MORE</button>
+                        </div>
+                        <div class="subcol" id="subdiv4">
+                            <img src="subdiv4.png" alt="" height="10%" width="10%"><br>
+                            <p class="subp">GET PERSONAL FINANCING</p>
+                            <pre class="subl">
+Our personal loans can connect the dots between where
+you are and where you want to be.
+                            </pre>
+        <button class="lmbtn" onclick="window.location.href='https://mygsb.bank/personal/borrow/personal-loans/';">LEARN MORE</button>
+                        </div>
+                        <div class="subcol" id="subdiv5">
+                            <img src="subdiv5.png" alt="" height="10%" width="10%"><br>
+                            <p class="subp">FINANCE A COMMERCIAL PROPERTY</p>
+                            <pre class="subl">
+Flexible funding solutions to buy, build or develop your commercial
+property and help get the deal done.
+                            </pre>
+<button class="lmbtn" onclick="window.location.href= 'https://mygsb.bank/business/borrow/commercial-real-estate-loans/';">LEARN MORE</button>
+                        </div>
+                        <div class="subcol" id="subdiv6">
+                            <img src="subdiv1.jpg" alt=""><br>
+                            <p class="subp" id="subp6">OPEN A BUSINESS OWNER’S CHECKING ACCOUNT</p>
+                            <pre class="subl">
+Our business checking accounts equip your company with the access
+and cash flow solutions you need to thrive.
+                            </pre>
+        <button class="lmbtn" onclick="window.location.href='https://mygsb.bank/business/bank/business-checking/';">LEARN MORE</button>
+                        </div>
+                        <div class="subcol" id="subdiv7">
+                            <img src="subdiv7.png" alt="" height="10%" width="10%"><br>
+                            <p class="subp">APPLY FOR A COMMERCIAL LOAN</p>
+                            <pre class="subl">
+Our seasoned, local lending experts understand the market, and
+can offer a variety of financing solutions as sophisticated
+and unique as your business.
+                            </pre>
+    <button class="lmbtn" onclick="window.location.href='https://mygsb.bank/business/borrow/term-loans/';">LEARN MORE</button>
+                        </div>
+                        <div class="subcol" id="subdiv8">
+                            <img src="subdiv8.png" alt="" height="10%" width="10%"><br>
+                            <p class="subp">MANAGE YOUR BUSINESS SAVINGS</p>
+                            <pre class="subl">
+We offer a wide range of business savings accounts to
+help your business succeed.
+                            </pre>
+        <button class="lmbtn" onclick="window.location.href='https://mygsb.bank/business/bank/business-savings/';">LEARN MORE</button>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section style="background-color: rgb(9, 9, 125)">
+            <h1 id="serv">Our Services</h1>
+        <div class="services">
+        <div class="row">
+        <div class="column1">
+            <img src="bc.jpg" alt="" height="22%" width="22%">
+            <h4>BUSINESS CONSULTING</h4>
+            <p class="serv_text">Dedicated business banking and not-for-profit services from local bankers invested in your success.</p>
+        </div>
+        <div class="column1">
+            <img src="card.jpg" alt="" height="50%" width="50%">
+            <h4>CREDIT CARD</h4>
+            <p class="serv_text">Checking, savings, loans and more from locals who are here to help in-person or online.</p>
+        </div>
+        <div class="column1">
+            <img src="im.jpg" alt="" height="27%" width="27%">
+            <h4>INCOME MONITORING</h4>
+            <p class="serv_text">Checking, savings, loans and more from locals who are here to help in-person or online.</p>
+        </div>
+        </div>
+        <div class="row">
+        <div class="column1">
+            <img src="ic.jpg" alt="" height="40%" width="40%">
+            <h4>INSURANCE CONSULTING</h4>
+            <p class="serv_text">Protect what you’ve earned, grow your wealth and build your legacy for the next generation.</p>
+        </div>
+        <div class="column1">
+            <img src="fi.jpg" alt="" height="26%" width="26%">
+            <h4>FINANCIAL DEVELOPMENT</h4>
+            <p class="serv_text">Financing, banking, and treasury management services tailored to your business’ goals.</p>
+        </div>
+        <div class="column1">
+            <img src="fm.jpg" alt="" height="25%" width="25%">
+            <h4>FINANCIAL MANAGEMENT</h4>
+            <p class="serv_text">Financing, banking, and treasury management services tailored to your business’ goals.</p>
+        </div>
+        </div>
+    </div>
+    </section>
+    <section id="s4">
+        <h1 class="adata">About Us</h1>
+        <div class="">
+            <div class="row">
+                <div class="column3">
+                    <br><br><br><br>
+                    <img id="aboutus" src="data.jpg" alt="">
+                </div>
+                <div class="column3">
+                    <div class="animatebox">
+                    <h2 class="abtus">We Solve Your Financial Problem</h2>
+                    <p class="aboutdata">
+Quick Banking a Fortune 500 company, is an Indian Multinational,
+Public Sector Banking and Financial services statutory body
+headquartered in Mumbai. <br><br>
+The rich heritage and legacy of over 200 years, accredits SBI 
+as the most trusted Bank by Indians through generations. <br><br>
+The largest Indian Bank with 1/4th market share, serves
+over 45 crore customers through its vast network of over
+22,000 branches with an undeterred focus on innovation,
+which stems from the core values of the Bank-Service,
+Transparency, Ethics, Politeness and Sustainability.<br><br>
+The Bank has successfully diversified businesses through
+its various subsidiaries.<br><br>
+Growing with times, SBI continues to redefine banking in
+India, as it aims to offer responsible and sustainable
+Banking solutions.. <br><br><br><br>
+                    </p>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="background-color: rgb(249, 247, 247);" id="s5">
+        <h1 class="fcontact">Contact Us</h1>
+        <form action="" id="form2">
+            <h1 class="fcontact">Contact Form</h1>
+            <label for="firstname" class="labeldata2">First Name</label><br><br>
+            <input type="text" name="firstname" id="fname2" required><br><br>
+            <label for="lastname" class="labeldata2">Last Name</label><br><br>
+            <input type="text" name="lastname" id="lname2" required><br><br>
+            <label for="email" class="labeldata2">Email</label><br><br>
+            <input type="email" id="email2" required><br><br>
+            <label for="subject" class="labeldata2">Subject</label><br><br
+            input type="text" name="subject" id="subject2" required><br><br>
+            <label for="message" class="labeldata2">Message</label><br><br>
+            <textarea name="message" id="message2" cols="30" rows="7" placeholder="Write your notes and question here..."></textarea>
+            <br><br>
+            <input type="submit" value="Send Message" id="submitbtn2">
+        </form>
+        <br>
+    </section>
+     <section id="s6">
+        <div id="newsletterbox">
+            <form action="" id="subform">
+                <label for="newsletter" class="labeldata3">Subscribe Newsletter</label><br><br><br>
+                <input type="email" name="email" id="subemail" required><input type="submit" value="Send" id="submitbtn3">
+            </form>
+        </div>
+    </section>
+</main>
+    <footer>
+        <div>
+            <div class="row">
+                <div class="column2">
+                    <h3 class="foothead">Quick Links</h3><hr><br>
+                    <a class="foot" href="#">Terms</a><br><br>
+                    <a class="foot" href="#">Policy</a> <br><br>
+                    <a class="foot" href="#s4">About Us</a><br><br>
+                    <a class="foot" href="#">Services</a><br><br>
+                    <a class="foot" href="#">Testimonials</a><br><br>
+                    <a class="foot" href="#s5">Contact Us</a><br><br>
+                </div>
+                <div class="column2">
+                    <h3 class="foothead">About</h3><hr><br>
+                    <a class="foot" href="#">Careers</a><br><br>
+                    <a class="foot" href="#">Community</a><br><br>
+                    <a class="foot" href="#">Leadership</a><br><br>
+                    <a class="foot" href="#">Media Center</a><br><br>
+                    <a class="foot" href="#">Shareholder Relations</a><br><br>
+                    <a class="foot" href="#">Work Cafe</a><br><br>
+                </div>
+                <div class="column2">
+                    <h3 class="foothead">Resources</h3><hr><br>
+                    <a class="foot" href="#">Privary and Security</a><br><br>
+                    <a class="foot" href="#">Site Map</a><br><br>
+                    <a class="foot" href="#">Service Members Civil Relief Act</a><br><br>
+                    <a class="foot" href="#">(SCRA) Benefits</a><br><br>
+                    <a class="foot" href="#">Help for Homeowners Having</a><br><br>
+                    <a class="foot" href="#">Difficulty Paying their Mortgage</a><br><br>
+                </div>
+                <div class="column2">
+                    <h3 class="foothead">Customer Service</h3><hr><br>
+                    <a class="foot" href="#">Support & FAQ's</a><br><br>
+                    <a class="foot" href="#">Find a Branch/ATM</a><br><br>
+                </div>
+            </div>
+            <hr>
+            <h4 style="text-align: center;">Copyright ©2023 All rights reserved</h4>
+            <br><br><br>
+        </div>
+    </footer>
+</body>
+</html>
